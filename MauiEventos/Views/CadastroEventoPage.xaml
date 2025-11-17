@@ -1,0 +1,39 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:model="clr-namespace:MauiEventos.Models"
+             x:Class="MauiEventos.Views.CadastroEventoPage"
+             Title="Cadastro de Evento">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Cadastro de Evento" Style="{StaticResource TituloPagina}" />
+
+            <Label Text="Nome do Evento" />
+            <Entry Text="{Binding Nome}" Placeholder="Ex: Conferência 2025" />
+
+            <Label Text="Data de Início" />
+            <DatePicker Date="{Binding DataInicio}" />
+
+            <Label Text="Data de Término" />
+            <DatePicker Date="{Binding DataTermino}" />
+
+            <Label Text="Número de Participantes" />
+            <Entry Keyboard="Numeric" Placeholder="Ex: 150"
+                   Text="{Binding NumeroParticipantes}" />
+
+            <Label Text="Local do Evento" />
+            <Entry Text="{Binding Local}" Placeholder="Ex: São Paulo - SP" />
+
+            <Label Text="Custo por Participante" />
+            <Entry Keyboard="Numeric" Placeholder="Ex: 50.00"
+                   Text="{Binding CustoPorParticipante}" />
+
+            <Button Text="Cadastrar Evento"
+                    BackgroundColor="{StaticResource CorRoxoEscuro}"
+                    Clicked="Cadastrar_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

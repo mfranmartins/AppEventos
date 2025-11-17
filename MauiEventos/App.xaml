@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiEventos.App">
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <!-- Paleta -->
+            <Color x:Key="CorFundo">#121212</Color>
+            <Color x:Key="CorRoxo">#7B2CBF</Color>
+            <Color x:Key="CorRoxoEscuro">#3A0CA3</Color>
+            <Color x:Key="CorTextoClaro">#EEEEEE</Color>
+            <Color x:Key="CorAmarelo">#FFBE0B</Color>
+
+            <!-- Estilos Globais -->
+            <Style TargetType="ContentPage">
+                <Setter Property="BackgroundColor" Value="{StaticResource CorFundo}" />
+            </Style>
+
+            <Style TargetType="Label">
+                <Setter Property="TextColor" Value="{StaticResource CorTextoClaro}" />
+                <Setter Property="FontSize" Value="16" />
+            </Style>
+
+            <Style TargetType="Entry">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="PlaceholderColor" Value="#BBBBBB" />
+                <Setter Property="BackgroundColor" Value="#1E1E1E" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="HeightRequest" Value="45" />
+                <Setter Property="Margin" Value="0,5" />
+                <!-- Padding removido para evitar erro XC0001 -->
+            </Style>
+
+            <Style TargetType="DatePicker">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="BackgroundColor" Value="#1E1E1E" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="HeightRequest" Value="45" />
+                <Setter Property="Margin" Value="0,5" />
+            </Style>
+
+            <Style TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource CorRoxo}" />
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="HeightRequest" Value="50" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="CornerRadius" Value="12" />
+                <Setter Property="Margin" Value="0,10" />
+            </Style>
+
+            <Style x:Key="TituloPagina" TargetType="Label">
+                <Setter Property="FontSize" Value="26" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="TextColor" Value="{StaticResource CorAmarelo}" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="Margin" Value="0,15" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
